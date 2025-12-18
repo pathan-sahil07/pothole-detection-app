@@ -1,0 +1,6 @@
+train: /Users/pathansahil/pothole_dataset/images/train
+val: /Users/pathansahil/pothole_dataset/images/val
+
+nc: 1  # number of classes
+names: ['pothole']  # class names
+

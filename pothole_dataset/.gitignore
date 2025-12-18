@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS system files
+.DS_Store
+
+# Environments
+.env
+*.env
+
+# Large files or folders (datasets, models, runs)
+runs/
+annotations/
+images/
+labels/
+*.pt
+*.onnx
+
+# Gradio cache
+gradio_cached_examples/
